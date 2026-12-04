@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Olivia UI</title>
     <link rel="stylesheet" href="./src/output.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,23 +43,23 @@
             <div class="h-10 w-full flex items-center">
                 <div class="h-10 w-[80%] min-w-0 flex items-center">
                     <ul class="w-full flex justify-between items-center gap-1 md:gap-2 lg:gap-4 px-2 text-xs md:text-xs lg:text-sm xl:text-base text-white whitespace-nowrap">
-                        <li><i><i class="fa-solid fa-bars"></i></i>
-                            Home</li>
-                        <li class="hidden md:block">Fashion</li>
-                        <li class="hidden md:block">Men</li>
-                        <li class="hidden md:block">Women</li>
-                        <li>About Us</li>
-                        <li class="hidden md:block">Cosmetic</li>
-                        <li class="hidden md:block">Shop</li>
-                        <li class="hidden md:block">Blog</li>
-                        <li>Contect Us</li>
+                        <li class="hover:border-b-2"><i><i class="fa-solid fa-bars"></i></i>
+                            <a href="#">Home</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Fashion</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Men</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Women</a></li>
+                        <li class="hover:border-b-2"><a href="#">About Us</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Cosmetic</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Shop</a></li>
+                        <li class="hidden md:block hover:border-b-2"><a href="#">Blog</a></li>
+                        <li class="hover:border-b-2"><a href="#">Contect Us</a></li>
                     </ul>
                 </div>
 
                 <!-- right -->
                 <div class="h-10 w-[20%] min-w-0 border-l border-white hidden md:flex items-center justify-center px-1">
                     <ul class="w-full flex justify-center items-center text-center text-xs lg:text-sm text-white">
-                        <li>Free Shoping for order over $200</li>
+                        <li class="hover:border-b-2"><a href="#">Free Shoping for order over $200</a></li>
                     </ul>
                 </div>
             </div>
@@ -80,7 +80,7 @@
                     <h1 class="text-4xl md:text-6xl font-bold font-fashion">Trendy <br> fashion Clothes</h1>
                     <p class="py-5 text-white/50">New Spring Collection <br class="md:hidden"> sale Up to <span
                             class="text-white font-bold">-30%</span> off</p>
-                    <button class="h-10 w-30 border">Shop Now</button>
+                    <button class="h-10 w-30 border hover:text-black hover:bg-[#C5A77B] cursor-pointer">Shop Now</button>
 
                 </div>
             </div>
@@ -93,7 +93,7 @@
                     <img src="./img/img 2.jpeg" alt="" class="h-full w-full">
                     <div class="absolute top-10 left-5 text-white">
                         <h1 class="text-2xl font-bold">25% off <br> Everything</h1>
-                        <button class="border-b">Shop Now</button>
+                        <button class=" hover:border-b-2 cursor-pointer">Shop Now</button>
                     </div>
 
                 </div>
@@ -104,7 +104,7 @@
                     <div class="text-white absolute top-20 left-5">
                         <p class="text-white/90">Up to 75% off</p>
                         <h1 class="text-2xl font-bold font-fashion">Men Collection</h1>
-                        <button class="border-b">Shop Now</button>
+                        <button class=" hover:border-b-2 cursor-pointer">Shop Now</button>
                     </div>
 
                 </div>
@@ -128,13 +128,13 @@
                     <div class="h-80 w-full bg-white flex border border-black/20">
                         <!-- left -->
                         <div class="h-full w-[50%]  flex flex-col justify-center items-center gap-5">
-                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center">
+                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center cursor-pointer hover:scale-105 transition-transform duration-300">
                                 <img src="./img/img 4.jpeg" alt="" class="h-18">
                             </div>
-                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center">
+                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center cursor-pointer hover:scale-105 transition-transform duration-300">
                                 <img src="./img/img 5.jpeg" alt="" class="h-18">
                             </div>
-                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center">
+                            <div class="h-20 w-25 border border-black/20 flex justify-center items-center cursor-pointer hover:scale-105 transition-transform duration-300">
                                 <img src="./img/img 6.jpeg" alt="" class="h-18">
                             </div>
 
@@ -198,11 +198,11 @@
 
                         </div>
                         <ul class="flex justify-end items-center text-[12px] md:text-[15px] gap-3 md:gap-5 h-full w-[50%]">
-                            <li class="text-[#837165]">Featured</li>
-                            <li>Latest</li>
-                            <li>Best Seller</li>
-                            <i><i class="fa-solid fa-left-long"></i></i>
-                            <i class="text-[#837165]"><i class="fa-solid fa-arrow-right"></i></i>
+                            <li class="text-[#837165] cursor-pointer hover:border-b-2">Featured</li>
+                            <li class="cursor-pointer hover:border-b-2">Latest</li>
+                            <li class="cursor-pointer hover:border-b-2">Best Seller</li>
+                            <i class="cursor-pointer"><i class="fa-solid fa-left-long"></i></i>
+                            <i class="text-[#837165] cursor-pointer"><i class="fa-solid fa-arrow-right"></i></i>
                         </ul>
 
                     </div>
@@ -210,8 +210,8 @@
                     <!-- right div -->
 
                     <div
-                        class="h-80 w-full flex-col md:flex-row  flex justify-center items-center gap-10 mt-90 md:mt-2">
-                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center relative">
+                        class="h-80 w-full flex-col md:flex-row  flex justify-center items-center gap-10 mt-90 md:mt-2 ">
+                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center relative hover:scale-105 transition-transform duration-300 cursor-pointer">
                             <div class="h-40 w-full  flex justify-center mt-5">
                                 <img src="./img/img 7.png" alt="" class="h-full">
                             </div>
@@ -229,8 +229,8 @@
                             </div>
 
 
-                            <div class="h-40 w-full  flex justify-center mt-5">
-                                <div class="text-center">
+                            <div class="h-40 w-full  flex justify-center mt-5 ">
+                                <div class="text-center ">
                                     <i class="text-yellow-200 text-[10px]"><i class="fa-solid fa-star"></i></i>
                                     <i class="text-yellow-200 text-[10px]"><i class="fa-solid fa-star"></i></i>
                                     <i class="text-yellow-200 text-[10px]"><i class="fa-solid fa-star"></i></i>
@@ -247,7 +247,7 @@
 
                         </div>
 
-                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center">
+                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center hover:scale-105 transition-transform duration-300 cursor-pointer">
                             <div class="h-40 w-full  flex justify-center mt-5">
                                 <img src="./img/img 8.png" alt="" class="h-full">
                             </div>
@@ -271,7 +271,7 @@
 
                         </div>
 
-                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center">
+                        <div class="h-75 w-70  border border-black/20 flex flex-col justify-center hover:scale-105 transition-transform duration-300 cursor-pointer">
                             <div class="h-40 w-full  flex justify-center mt-5">
                                 <img src="./img/img 9.png" alt="" class="h-full">
                             </div>
